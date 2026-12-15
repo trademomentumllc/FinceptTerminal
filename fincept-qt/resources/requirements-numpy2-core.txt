@@ -29,7 +29,7 @@ curl_cffi==0.13.0
 protobuf>=3.20.2,<6.0.0
 websockets==15.0.1
 requests==2.32.5
-certifi==2025.11.12
+certifi==2026.10.18
 # Lets requests/urllib3 trust the OS certificate store (corporate TLS proxies)
 pip_system_certs==5.3
 beautifulsoup4==4.14.2
